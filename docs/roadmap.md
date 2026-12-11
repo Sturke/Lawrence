@@ -113,22 +113,25 @@ software-development target.
 
 The broader Lawrence program is maintained in three companion master documents:
 
-- **LAWRENCE_BUTLER_ROADMAP.md** — the master strategic roadmap for Project Butler
+- **[LAWRENCE_BUTLER_ROADMAP.md](master/LAWRENCE_BUTLER_ROADMAP.md)** — the master strategic roadmap for Project Butler
   and the path toward Lawrence.
-- **LAWRENCE_DESIGN_CHARTER.md** — the working design authority for user sovereignty,
+- **[LAWRENCE_DESIGN_CHARTER.md](master/LAWRENCE_DESIGN_CHARTER.md)** — the working design authority for user sovereignty,
   privacy, memory, permissions, auditability, safety boundaries, and related
   architectural requirements.
-- **LAWRENCE_VALIDATION_REGISTER.md** — the companion validation framework for
+- **[LAWRENCE_VALIDATION_REGISTER.md](master/LAWRENCE_VALIDATION_REGISTER.md)** — the companion validation framework for
   testing whether Lawrence satisfies the Charter and other accepted requirements.
 
-The **Lawrence Design Charter v0.1 working draft exists**. Its requirements and
-authority model are not yet fully accepted or enforced in code. Future work
+The **Lawrence Design Charter v0.2** establishes the accepted architectural
+vision, principles A01–A09, and dual Gatekeeper control boundaries under
+Decision 008. Its remaining requirements and authority model are not yet
+fully accepted or enforced in code. Future work
 includes reviewing applicable Charter rules with Burke, versioning accepted
 requirements, making appropriate rules machine-readable, and connecting them
 to Gatekeeper enforcement.
 
-The **Lawrence Validation Register v0.1 exists as a scenario draft**. Its T01–T12
-validation scenarios have not yet been run. Future work includes refining these
+The **Lawrence Validation Register v0.2** contains scenarios T01–T19 and
+architectural review requirements. These validation scenarios have not
+yet been run. Future work includes refining these
 into executable validation tests, recording evidence and results, and maintaining
 the register as Lawrence gains capabilities.
 

@@ -135,3 +135,46 @@ development milestone.
 
 See the [Project Accountability Protocol](accountability.md) for local
 verification, GitHub controls, and the review handoff.
+
+---
+
+## Decision 008 — Personal Intelligence Operating Environment Architecture
+
+**Date:** December 10, 2026
+
+**Decision:**
+
+Lawrence shall evolve into a persistent, modular,
+model-independent Personal Intelligence Operating Environment
+operating above conventional operating systems, applications,
+services, and hardware under human authority.
+
+The architectural vision, component identities, principles
+A01–A09, and dual Gatekeeper control boundaries are defined
+in the [Lawrence Design Charter v0.2](master/LAWRENCE_DESIGN_CHARTER.md).
+
+**Reason:**
+
+Lawrence's long-term responsibilities require a coherent,
+extensible architecture rather than a monolithic application
+or a collection of unrelated capabilities.
+
+This decision extends Decisions 001 and 006 while preserving
+the existing architectural commitments and human authority.
+
+**Implementation boundaries:**
+
+- Architectural acceptance does not establish implementation
+  or runtime validation.
+- Existing authority requirements and open decisions remain
+  subject to review.
+- MCP remains a candidate integration technology, not an
+  approved dependency.
+- Existing implementation priorities remain unchanged.
+- Development remains governed by Decision 007.
+
+**References:**
+
+- [Master Roadmap](master/LAWRENCE_BUTLER_ROADMAP.md)
+- [Design Charter](master/LAWRENCE_DESIGN_CHARTER.md)
+- [Validation Register](master/LAWRENCE_VALIDATION_REGISTER.md)

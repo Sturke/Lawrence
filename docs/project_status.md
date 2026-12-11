@@ -1,5 +1,48 @@
 # Current Project Status
 
+## Architectural foundation — December 10, 2026
+
+- Burke accepted Decision 008, establishing Lawrence as a Personal
+  Intelligence Operating Environment.
+- Established the three authoritative repository master documents:
+  - [Master Roadmap](master/LAWRENCE_BUTLER_ROADMAP.md)
+  - [Design Charter v0.2](master/LAWRENCE_DESIGN_CHARTER.md)
+  - [Validation Register v0.2](master/LAWRENCE_VALIDATION_REGISTER.md)
+- Defined Butler Core, architectural principles A01–A09, and dual
+  Gatekeeper control boundaries.
+- Added validation scenarios T13–T19 while preserving T01–T12.
+  All 19 scenarios remain Not run.
+- MCP remains a candidate integration technology, not an approved dependency.
+- Implementation roadmap references reconciled.
+- No runtime code, operational permissions, or implementation priorities changed.
+
+**Development checkpoint:**
+
+- Feature branch: `docs/architecture-v0.2`
+- Base commit: `1afb78b`
+- Architectural commit: `cff9c3c`
+- Regression command: `.venv/bin/python -m pytest -q`
+- Result: 115 passed in 0.36 seconds.
+- Substantive comparison against earlier master documents completed.
+- Original architectural commit preserved on a local recovery branch.
+- Earlier master documents backed up outside both repositories.
+
+**Remaining before integration:**
+
+- Complete document and link review.
+- Commit and publish documentation reconciliation.
+- Open pull request and verify required CI checks.
+- Obtain Burke's explicit merge approval.
+- Synchronize both local checkouts.
+
+**Deferred work:**
+
+- Personality specification review and approval.
+- Historical implementation milestone reconciliation.
+- MCP evaluation and isolated validation.
+
+Existing implementation priorities remain unchanged.
+
 ## Controlled development workflow — November 27, 2026
 
 - Burke approved [Decision 007](decisions.md#decision-007--controlled-ai-assisted-development-workflow).
@@ -11,9 +54,10 @@
   updates agent and accountability instructions, and adds GitHub Actions CI.
   GitHub initially reported that `main` was unprotected. The pull request is
   the record for the hosted test result and verified protection settings.
-- PR #1 is open. The [review checklist](accountability.md#pull-request-review-checklist)
-  explains how to inspect the changes, confirm CI, and record merge approval.
-  Burke reviews the updated PR and decides whether to merge.
+- PR #1 was subsequently merged into GitHub main at `1afb78b`,
+  as verified by git fetch on December 10, 2026.
+  The [review checklist](accountability.md#pull-request-review-checklist)
+  governs subsequent pull request reviews.
 
 ## Manual saved-email quarantine
 
