@@ -1,7 +1,7 @@
 # Lawrence — Personality Specification
 
 **Version:** 0.1  
-**Status:** Proposed — pending owner approval  
+**Status:** Approved by Burke
 **Date:** December 3, 2026  
 **Project:** Butler / Lawrence
 
