@@ -1,5 +1,22 @@
 # Current Project Status
 
+## Personality preservation — December 24, 2026
+
+- Burke approved Personality Specification v0.1.
+- Burke approved the explicit Michael Caine character
+  and temperament refinement in v0.2.
+- The [Personality Specification](personality.md)
+  remains independent of models, voice engines,
+  permissions, and physical embodiment.
+- An [exploratory text-only trial](personality-text-test.md)
+  using v0.1 demonstrated appropriate tone and truthful
+  reporting under simulated conditions.
+- No live tools, runtime personality integration,
+  or independent permission enforcement were tested.
+- Architectural validation scenarios T01–T19 remain unchanged.
+- No runtime code or operational authority changed.
+
+
 ## Architectural foundation — December 10, 2026
 
 - Burke accepted Decision 008, establishing Lawrence as a Personal
